@@ -4,20 +4,21 @@ body {
   display: grid;
   place-items: center;
   background: #f1f5f9;
-  color: white;
+  color: #0f172a;
   font-family: Vazirmatn, Tahoma, sans-serif;
 }
 
 .card {
   padding: 48px 64px;
   border-radius: 24px;
-  background: #1e293b;
+  background: white;
   text-align: center;
 }
 
 .logo {
   width: 280px;
   margin-bottom: 24px;
+  filter: brightness(0.4);
 }
 
 h1 {
